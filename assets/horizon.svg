@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" role="img" aria-labelledby="title">
+  <title id="title">GuruCharan Kondaveti • Computer Science and Engineering at KL University</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.95" y2=".4">
+      <stop stop-color="#0a162b"/><stop offset=".55" stop-color="#142948"/><stop offset="1" stop-color="#245d78"/>
+    </linearGradient>
+    <radialGradient id="dusk" cx="81%" cy="67%" r="47%">
+      <stop stop-color="#ffb36e"/><stop offset=".34" stop-color="#cf7866" stop-opacity=".8"/><stop offset="1" stop-color="#2b5672" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff6bd"/><stop offset="1" stop-color="#ff935d"/>
+    </linearGradient>
+    <linearGradient id="trail"><stop stop-color="#a6f2e3" stop-opacity="0"/><stop offset="1" stop-color="#e8fff4"/></linearGradient>
+    <clipPath id="frame"><rect width="1120" height="310" rx="24"/></clipPath>
+    <path id="glint" d="M0 -7 1 -1 6 0 1 1 0 7 -1 1 -6 0 -1 -1Z"/>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        #meteor {animation: glide 9s ease-out infinite}
+        #spark {animation: glow 4s ease-in-out infinite}
+        #cursor {animation: glow 2s ease-in-out infinite}
+      }
+      @keyframes glide {0%,64% {opacity:0; transform:translate(-155px,-66px)} 69% {opacity:1} 82%,100% {opacity:0;transform:translate(70px,30px)}}
+      @keyframes glow {0%,100% {opacity:1} 50% {opacity:.32}}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="310" fill="url(#sky)"/>
+    <rect width="1120" height="310" fill="url(#dusk)"/>
+    <path d="M0 7h1M474 20h1M577 73h1M513 4h1M65 90h1M995 18h1M851 13h1M736 78h1M902 44h1M992 13h1M1055 53h1M289 78h1M258 31h1M953 50h1M1003 137h1M246 58h1M152 43h1M916 32h1M685 41h1M808 60h1M737 85h1M450 32h1M220 23h1M650 39h1M508 49h1M852 150h1M415 48h1M153 15h1M91 76h1M207 81h1M49 59h1M5 82h1M656 29h1M280 75h1M426 26h1M584 84h1M660 30h1M472 36h1M190 51h1M679 81h1M741 164h1M550 31h1M1025 95h1M921 90h1M1101 101h1M256 46h1M987 169h1M363 20h1M867 16h1M390 81h1M735 94h1M1012 98h1M857 134h1M979 4h1M636 42h1M690 18h1M215 56h1M414 9h1M1067 110h1M174 4h1M919 95h1M104 78h1M933 0h1M83 40h1M680 78h1M556 19h1M739 22h1M1075 3h1M551 53h1M227 19h1M328 57h1M269 55h1M540 62h1M443 47h1M913 26h1M431 73h1M1015 35h1M1004 94h1M1039 35h1M303 83h1M765 143h1M76 27h1" stroke="#c5e9fb" stroke-linecap="round" stroke-opacity=".68" stroke-width="1.5"/>
+    <g fill="#dbfaff" id="spark"><use href="#glint" x="597" y="49"/><use href="#glint" x="772" y="88"/><use href="#glint" x="1050" y="77"/><use href="#glint" x="390" y="76"/></g>
+    <path id="meteor" d="M679 25l100 40" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="912" cy="165" r="79" fill="url(#sun)"/>
+    <path fill="#9d5b59" opacity=".5" d="M792 170h97l-38 3h-59zm110 21h116v3H902zm44-47h113l-52 3h-61z"/>
+    <path d="M475 277 645 219 692 223 748 193 786 198 845 159 872 177 900 173 921 188 986 135 1013 145 1050 115 1120 139V310H460Z" fill="#574760"/>
+    <path d="m845 159-31 33 29-16 8 3 7-11 14 9zM986 135l-35 39 36-25 11 4 15-8zM1050 115l-26 31 30-15 24 6z" fill="#e4a486"/>
+    <path d="M1120 112 1051 158 1036 158 967 207 943 195 890 225 849 205 805 211 773 191 749 207 691 198 643 241 542 236 439 266 0 218V310H1120Z" fill="#243553"/>
+    <path d="M0 240 92 256 192 246 338 275 466 241 539 258 657 243 717 255 765 227 818 239 877 215 932 238 975 215 1040 193 1120 161V310H0Z" fill="#15253e"/>
+    <path d="M0 252l-6 25h12ZM13 250l-6 27h13ZM26 266l-3 12h6ZM39 264l-4 15h7ZM52 264l-4 15h7ZM65 258l-5 22h11ZM78 273l-2 8h4ZM91 265l-4 17h8ZM104 259l-6 25h12ZM117 277l-2 8h4ZM130 275l-3 11h5ZM143 273l-3 14h7ZM156 263l-6 25h12ZM169 278l-3 11h5ZM182 276l-3 13h6ZM195 281l-2 9h4ZM208 266l-6 25h12ZM221 284l-2 7h3ZM234 283l-2 9h4ZM247 266l-6 26h12ZM260 281l-3 11h5ZM273 271l-5 21h10ZM286 284l-2 8h4ZM299 280l-3 11h5ZM312 268l-6 23h11ZM325 269l-5 21h10ZM338 270l-5 20h10ZM351 268l-5 21h10ZM364 268l-5 20h10ZM377 273l-3 14h7ZM390 270l-4 16h8ZM403 271l-3 14h7ZM416 267l-4 17h8ZM429 263l-5 20h10ZM442 262l-5 20h10ZM455 262l-5 19h9ZM468 265l-4 15h7ZM481 256l-6 23h11ZM494 258l-5 20h10ZM507 258l-5 19h9ZM520 262l-4 15h7ZM533 249l-6 27h13ZM546 255l-5 21h10ZM559 249l-6 27h13ZM572 265l-3 11h5ZM585 251l-6 25h12ZM598 252l-6 25h12ZM611 266l-3 11h5ZM624 258l-5 20h10ZM637 258l-5 20h10ZM650 252l-6 27h13ZM663 269l-3 11h5ZM676 257l-6 24h12ZM689 256l-6 26h12ZM702 255l-7 28h13ZM715 265l-5 19h9ZM728 268l-4 17h8ZM741 271l-3 13h6ZM754 268l-4 15h7ZM767 275l-2 7h3ZM780 271l-2 9h4ZM793 269l-2 10h5ZM806 255l-5 22h11ZM819 265l-2 10h5ZM832 263l-3 11h5ZM845 256l-4 16h8ZM858 244l-6 25h12ZM871 248l-5 19h9ZM884 240l-6 25h12ZM897 248l-3 14h7ZM910 232l-6 27h13ZM923 236l-5 21h10ZM936 233l-5 21h10ZM949 227l-6 24h12ZM962 223l-6 24h12ZM975 217l-6 27h13ZM988 227l-3 14h7ZM1001 217l-5 20h10ZM1014 217l-4 17h8ZM1027 224l-2 7h3ZM1040 213l-3 14h7ZM1053 205l-5 19h9ZM1066 194l-6 27h13ZM1079 195l-6 23h11ZM1092 197l-4 18h9ZM1105 203l-2 9h4ZM1118 202l-2 7h3ZM1131 198l-2 8h4ZM1144 176l-6 27h13ZM1157 183l-4 18h9Z" fill="#0b192d"/>
+    <path d="M0 272Q60 279 140 283T336 282 528 278 728 286L913 252 1120 207V310H0Z" fill="#0b192d"/>
+    <g fill="#0b192d" stroke="#0b192d" stroke-linejoin="round">
+      <path d="M971 243v-53h87v53zM961 190l33-27h40l34 27z"/>
+      <path d="M996 166v-19h9v19" stroke-width="3"/>
+      <path d="M1008 194h13v17h-13zM1032 194h13v17h-13z" fill="#ffbf72"/>
+      <path d="M938 230v-55l-10 26h5l-12 16h7l-8 13zM938 230v-55l10 26h-5l12 16h-7l8 13z"/>
+    </g>
+    <g font-family="DejaVu Sans, Arial, sans-serif">
+      <path d="m58 63 11 10-11 10" fill="none" stroke="#86f1d9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="cursor" d="M75 83h15" stroke="#86f1d9" stroke-width="4"/>
+      <text x="104" y="80" fill="#9ee9df" font-family="DejaVu Sans Mono, monospace" font-size="20" letter-spacing="1">gurucharan-k</text>
+      <text x="53" y="155" fill="#fffaf0" font-size="58" font-weight="700" letter-spacing="-2">GuruCharan Kondaveti</text>
+      <text x="57" y="201" fill="#deecfa" font-size="23">Computer Science &amp; Engineering  ·  KL University</text>
+    </g>
+  </g>
+</svg>

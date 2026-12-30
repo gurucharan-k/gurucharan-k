@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171" height="40" viewBox="0 0 171 40" role="img" aria-label="SouChef demo">
+  <rect x=".5" y=".5" width="170" height="39" rx="10" fill="#ffd7ab" stroke="#392418" stroke-opacity=".28"/>
+  <g transform="translate(13 10) scale(.82)" color="#392418" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></g>
+  <text x="41" y="25" fill="#392418" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold">SouChef demo</text>
+</svg>
