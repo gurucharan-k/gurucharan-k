@@ -36,7 +36,7 @@ Select a screen to open the code behind it.
 
 Each diary entry has its own ID. When I log a dish from a recipe, the entry also stores that recipe’s ID. Two recipes can have the same name and still keep their notes separate.
 
-[Follow the data flow](https://github.com/gurucharan-k/SouChef/blob/main/docs/how-it-works.md) · [Inspect browser storage](https://github.com/gurucharan-k/SouChef/blob/main/src/hooks/useLocalStorage.ts) · [See the reload test](https://github.com/gurucharan-k/SouChef/blob/6f4e0079ffea8e71f2886cf3dfe7e9582f990dfd/tests/browser.mjs#L177-L199)
+[Follow the data flow](https://github.com/gurucharan-k/SouChef/blob/main/docs/how-it-works.md) · [Inspect browser storage](https://github.com/gurucharan-k/SouChef/blob/main/src/hooks/useLocalStorage.ts) · [See the reload test](https://github.com/gurucharan-k/SouChef/blob/6f4e0079ffea8e71f2886cf3dfe7e9582f990dfd/tests/browser.mjs#L177-L198)
 
 </details>
 
